@@ -1,8 +1,8 @@
 %undefine _disable_source_fetch
 
 Name:          kubelogin-dist
-Version:       0.2.21
-Release:       2%{?dist}
+Version:       0.2.22
+Release:       1%{?dist}
 Summary:       A Kubernetes credential (exec) plugin implementing azure authentication 
 License:       MIT
 URL:           https://github.com/Azure/kubelogin/releases/latest
